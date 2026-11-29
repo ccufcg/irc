@@ -1,31 +1,36 @@
-# Interconexão de Redes de Computadores
+# Interconexão de Redes de Computadores (IRC)
 
-Este repositório é utilizado para as atividades práticas da disciplina de Interconexão Redes de Computadores do curso de Ciência da Computação da Universidade Federal de Campina Grande (UFCG).
+Repositório público da disciplina **Interconexão de Redes de Computadores**, do curso de Ciência da Computação da Universidade Federal de Campina Grande (UFCG / CEEI / UASC). Carga horária de 60h, 4 créditos.
 
-## Atividades Práticas
+Aqui ficam as atividades práticas, os roteiros das demonstrações de aula e os tutoriais do ambiente de laboratório (GNS3).
 
-Abaixo, você encontrará uma tabela com todas as atividades práticas do semestre. Mantenha-se atento às datas de entrega e aos requisitos de cada laboratório!
+## Por onde começar
 
-| Unidade | Atividade                         | Tópicos Abordados                                                                                                                                           | Status        | Link para a Atividade                              |
-| :------ | :-------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------ | :------------------------------------------------- |
-| 1       | Módulo 01: Revisão de Conceitos | Endereçamento IPv4 e roteamento estático com Extreme OS (EXOS) no GNS3.                                                                                    | ✅ Concluído | [Acessar Atividade](./modulo01/README.md)           |
-| 2       | Projeto de Cabeamento Estruturado | Levantamento de pontos, planta de cabeamento estruturado, backbone entre pavimentos, lista de materiais, orçamento e plano de endereçamento IP (VLSM).     | ✅ Concluído | [Acessar Atividade](./modulo02/projeto/README.md)   |
-| 3       | Projeto de VLAN na UASC           | Projetar o plano de endereçamento (VLSM), topologia e switch que roteia, tronco 802.1Q, DHCP e roteamento entre VLANs, testes de aceite para a rede da UASC | 🔥 ATUAL      | [Acessar Atividade](./modulo03/vlan-uasc/README.md) |
-| 3       | Projeto de proteção L2           | Projetar o dominios STP em um cenario real | 🔥 ATUAL      | [Acessar Atividade](./modulo03/vlan-uasc/README.md) |
-| 3       | Seminário: ACL na rede da UASC    | Escolher um problema na rede da UASC, resolvê-lo com ACL (camada 2, 3 ou 4), demonstrar no GNS3 e apresentar | 🔜 Próximo    | [Acessar Atividade](./modulo03/acl/README.md) |
+1. **Prepare o ambiente.** Siga o [tutorial de instalação do GNS3 e dos appliances](atividades/docs/README.md). Isso é feito uma única vez, antes do primeiro laboratório.
+2. **Acompanhe as atividades.** A lista de atividades, com status e link para cada enunciado, está em [atividades/](atividades/README.md).
+3. **Reveja as aulas.** Os roteiros para reproduzir em casa as demonstrações feitas em sala estão em [roteiros/](roteiros/README.md).
 
-<!-- | 1 | Laboratório 1: Modulação Digital com Áudio & Análise de erros de comunicação | Conversão de bits em sinais de áudio (FSK), codificação, decodificação, impacto do ruído. | 🔥 ATUAL | [Acessar Atividade](./lab01/modulacao/README.md) | -->
+## Conteúdo do repositório
 
+| Pasta | O que tem |
+|---|---|
+| [`atividades/docs/`](atividades/docs/README.md) | Tutoriais de instalação e uso do ambiente (GNS3, IRC-Lab, EXOS) |
+| [`atividades/`](atividades/README.md) | Enunciados das atividades práticas e projetos avaliativos, organizados por módulo |
+| [`roteiros/`](roteiros/README.md) | Roteiros passo a passo das demonstrações de aula e os cenários do GNS3 para importar |
 
-<!-- | 1 | Laboratório 2:  Implementação e Análise de erros de comunicação com CRC. | ✅ Concluído | [Acessar Atividade](./deteccao_de_erro//README.md) |
-| 2 | **Laboratório 3**: Roteamento Dinâmico. Implementação do vetor de distancia. | 🔥 ATUAL | **[Acessar Atividade](./roteamento/README.md)** | -->
+## Módulos da disciplina
 
-<!-- | 1      | Laboratório 2: Análise de Protocolos com Wireshark | Captura e análise de pacotes, funcionamento de protocolos em diferentes camadas. | ⏳ Em Andamento | - |
-| 2      | Laboratório 3: Endereçamento IP e Subnetting | Classes de IP, cálculo de sub-redes, máscara de sub-rede, CIDR. | 🔜 Próximo | - |
-| 2      | Laboratório 4: Roteamento Estático e Dinâmico | Configuração de rotas estáticas, protocolos de roteamento (RIP, OSPF). |  ✅ Concluído | - |
-| 3      | Laboratório 6: Camada de Transporte (TCP/UDP) | Conexões TCP (handshake), comunicação UDP, portas e sockets. | 🔜 Próximo | - |
-| 4      | Laboratório 7: Aplicações de Rede (HTTP, DNS, FTP) | Funcionamento de protocolos de aplicação, interação cliente-servidor. | 🔜 Próximo | - | -->
+| Módulo | Título | Assuntos |
+|---|---|---|
+| 01 | Revisão de Conceitos | OSI x TCP/IP; endereçamento IPv4 e roteamento; sinalização (baud, Nyquist, Shannon); multiplexação |
+| 02 | Cabeamento Estruturado e Infraestrutura Física | Normas (NBR 14565, TIA-568); cabeamento metálico e óptico; transceivers; GPON; projeto de cabeamento |
+| 03 | Interconexão de Camada 2 | Switches e domínios de colisão/broadcast; VLANs e 802.1Q; LACP; Spanning Tree; ACL, port security, DHCP snooping, DAI; 802.1X |
+| 04 | Roteamento | ARP, IP, TCP/UDP; tabela de roteamento; RIP; OSPF; multicast |
+| 05 | BGP e Interconexão entre Domínios | Sistemas autônomos; atributos e políticas BGP; trânsito, peering e IX.br; hijacking, RPKI, RTBH |
+| 06 | QoS e Engenharia de Tráfego | QoS (marcação, policing/shaping, filas, DiffServ); MPLS; SD-WAN |
+| 07 | VPN | Túneis site-to-site e acesso remoto; IPsec e IKEv2; WireGuard |
+| 08 | IPv6 e NAT | Endereçamento IPv6, NDP, SLAAC, DHCPv6; mecanismos de transição; NAT44 e CGNAT |
 
-Certifique-se de seguir as instruções contidas no arquivo da atividade para um bom desempenho.
+## Licença
 
-Bons estudos!
+O material deste repositório é distribuído sob a licença [GPL-3.0](LICENSE).
