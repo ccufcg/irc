@@ -9,3 +9,4 @@ Antes do primeiro roteiro, prepare o ambiente com o [tutorial de instalação](.
 | Módulo | Tema | Roteiros |
 |---|---|---|
 | 03 | Interconexão de Camada 2 | [modulo03](modulo03/README.md) |
+| 04 | Roteamento | [modulo04](modulo04/README.md) |
